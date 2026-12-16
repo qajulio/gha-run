@@ -1,8 +1,8 @@
-# Corridas — SP Capital, Interior/Litoral & Internacional (2026/Dec/15)
+# Corridas — SP Capital, Interior/Litoral & Internacional (2026/Dec/16)
 
-Gerado em: 2026-12-15 05:00:11 (horário de São Paulo — UTC-3)
+Gerado em: 2026-12-16 17:03:48 (horário de São Paulo — UTC-3)
 
-## Corridas em São Paulo - Capital (SP) (2026/Dec/15)
+## Corridas em São Paulo - Capital (SP) (2026/Dec/16)
 
 | DATA | NOME | DISTANCIAS | LOCAL | ORGANIZACAO | OBSERVACAO | SITE |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10,10 +10,10 @@ Gerado em: 2026-12-15 05:00:11 (horário de São Paulo — UTC-3)
 | 2026/12/19 | NIGHT RUN TIETÊ | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/NIGHT+RUN+TIET%C3%8A+-88857 |
 | 2026/12/19 | Barbie Run São Paulo | - | São Paulo | Yescom | expo | https://yescom.com.br/barbierun/2026/sp/index.html |
 | 2026/12/20 | CORRIDA DO NARUTO - SÃO PAULO | - | São Paulo | ORG EVENTOS | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DO+NARUTO+-+S%C3%83O+PAULO-88258 |
-| 2026/12/20 | 5º JESUS LIVE RUN - CORRIDA DE RUA E CAMINHADA | - | São Paulo | ARTE FINAL BRASIL | Aberto | https://www.ticketsports.com.br/e/5%C2%BA+JESUS+LIVE+RUN+-+CORRIDA+DE+RUA+E+CAMINHADA-88474 |
 | 2026/12/20 | GOSPEL RUN | - | São Paulo | ATLETAS DO BEM | Aberto | https://www.ticketsports.com.br/e/GOSPEL+RUN-88030 |
 | 2026/12/24 | 1ª NATAL RUN | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/1%C2%AA+NATAL+RUN-89245 |
 | 2026/12/24 | CORRIDA DE NATAL 5KM | - | São Paulo | Prof° Neuri Dantas | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DE+NATAL+5KM-88827 |
+| 2026/12/26 | 30ª NIGHT RUN  PINHEIROS | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/30%C2%AA+NIGHT+RUN++PINHEIROS-86202 |
 | 2026/12/27 | 2ª CORRIDA RÉVEILLON RUN 2026 | - | São Paulo | Tonbonfa | Aberto | https://www.ticketsports.com.br/e/2%C2%AA+CORRIDA+R%C3%89VEILLON+RUN+2026-88096 |
 | 2026/12/27 | CORRIDA CELEBRA RÉVEILLON | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/CORRIDA+CELEBRA+R%C3%89VEILLON-88826 |
 | 2026/12/27 | 27 RUN 3KM- CORRIDA DE ANO NOVO | - | São Paulo | ATLETAS DO BEM | Aberto | https://www.ticketsports.com.br/e/27+RUN+3KM-+CORRIDA+DE+ANO+NOVO-89357 |
@@ -49,7 +49,7 @@ Gerado em: 2026-12-15 05:00:11 (horário de São Paulo — UTC-3)
 | 2027/03/07 | CORRIDA TOP RUN | - | São Paulo | FPB ESPORTES | Aberto | https://www.ticketsports.com.br/e/CORRIDA+TOP+RUN-89289 |
 | 2027/03/07 | 33ª Corrida Mulher-Maravilha São Paulo | - | São Paulo | Yescom | aberto | https://yescom.com.br/corridamulhermaravilha/2027/sp/index.html |
 | 2027/03/13 | CORRIDA GRANADO PINK SÃO PAULO 2027 | - | São Paulo | 5 Oceans | Aberto | https://www.ticketsports.com.br/e/CORRIDA+GRANADO+PINK+S%C3%83O+PAULO+2027-88976 |
-| 2027/03/14 | Combo Circuito Athenas | - | São Paulo | Iguana Sports | - | https://iguanasports.com.br/products/combo-circuito-athenas-2027 |
+| 2027/03/14 | Combo Circuito Athenas | - | São Paulo | Iguana Sports | - | https://iguanasports.com.br/blogs/calendario-corridas-de-rua/combo-circuito-athenas |
 | 2027/03/14 | WOMEN'S DAY - 2027 | - | São Paulo | WOMENS DAY | Aberto | https://www.ticketsports.com.br/e/WOMEN%27S+DAY+-+2027-88532 |
 | 2027/03/14 | BORBOLETAS RUN 2027 | - | São Paulo | TBF SPORTS BRASIL LTDA | Aberto | https://www.ticketsports.com.br/e/BORBOLETAS+RUN+2027-89312 |
 | 2027/03/14 | Athenas Run Faster 2027 | 10K, 15K, 21.1K, 5K | São Paulo | Iguana Sports | - | https://iguanasports.com.br/blogs/calendario-corridas-de-rua/athenas-run-faster-2027 |
@@ -90,7 +90,7 @@ Gerado em: 2026-12-15 05:00:11 (horário de São Paulo — UTC-3)
 | 2027/12/12 | Barbie Run São Paulo | - | São Paulo | Yescom | breve | https://yescom.com.br/ |
 | 2027/12/31 | CLUBE TRIATHLON SP 2027 | - | São Paulo | CBTRI | Aberto | https://www.ticketsports.com.br/e/CLUBE+TRIATHLON+SP+2027-89127 |
 
-## Corridas em São Paulo - Interior/Litoral (SP) (2026/Dec/15)
+## Corridas em São Paulo - Interior/Litoral (SP) (2026/Dec/16)
 
 | DATA | NOME | DISTANCIAS | LOCAL | ORGANIZACAO | OBSERVACAO | SITE |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -103,12 +103,11 @@ Gerado em: 2026-12-15 05:00:11 (horário de São Paulo — UTC-3)
 | 2026/12/20 | DESAFIO DE NATAL 2026 | - | São Vicente | ATP Marketing Esportivo | Aberto | https://www.ticketsports.com.br/e/DESAFIO+DE+NATAL+2026-88574 |
 | 2026/12/27 | CORRIDA DA VIRADA 2026 | - | Ribeirão Preto | RP SPORTS | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DA+VIRADA+2026-88715 |
 | 2026/12/27 | ALPHAVILLE RUN | - | Barueri | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/ALPHAVILLE+RUN+-88260 |
-| 2026/12/27 | SÃO VICENTE RUN 2026 | - | São Vicente | Educa Guarujá | Aberto | https://www.ticketsports.com.br/e/S%C3%83O+VICENTE+RUN+2026+-88698 |
 | 2026/12/30 | 35ª CORRIDA DE SÃO MIGUEL - JUQUEHY 2026 | - | São Sebastião | YPS Eventos Esportivos | Aberto | https://www.ticketsports.com.br/e/35%C2%AA+CORRIDA+DE+S%C3%83O+MIGUEL+-+JUQUEHY+2026-88917 |
-| 2026/12/31 | CIRCUITO CORRE SP 2027 | - | Piracicaba | Chelso Sports | Aberto | https://www.ticketsports.com.br/e/CIRCUITO+CORRE+SP+2027-88056 |
 | 2026/12/31 | 15ª CORRIDA DA VIRADA JOSEENSE 2026 | - | São José dos Campos | HL EVENTOS ESPORTIVOS | Aberto | https://www.ticketsports.com.br/e/15%C2%AA+CORRIDA+DA+VIRADA+JOSEENSE+2026-88121 |
 | 2027/01/16 | SAMBAXÉ RUN | - | São José do Rio Preto | CH RUNNERS | Aberto | https://www.ticketsports.com.br/e/SAMBAX%C3%89+RUN-88778 |
 | 2027/01/17 | 3ª MEIA MARATONA DE AMERICANA | - | Americana | Chelso Sports | Aberto | https://www.ticketsports.com.br/e/3%C2%AA+MEIA+MARATONA+DE+AMERICANA-88399 |
+| 2027/01/17 | CIRCUITO CORRE SP 2027 | - | Piracicaba | Chelso Sports | Aberto | https://www.ticketsports.com.br/e/CIRCUITO+CORRE+SP+2027-88056 |
 | 2027/01/17 | eco Run Club | - | Itatiba | UHUW EVENTOS | Aberto | https://www.ticketsports.com.br/e/eco+Run+Club-89222 |
 | 2027/01/20 | ANDAR COM FÉ, EU VOU! | - | Ribeirão Preto | EQUILIBRIO SPORTS | Aberto | https://www.ticketsports.com.br/e/ANDAR+COM+F%C3%89%2C+EU+VOU!-89232 |
 | 2027/01/23 | VIKINGS RUN 2027 | - | Piracicaba | Chelso Sports | Aberto | https://www.ticketsports.com.br/e/VIKINGS+RUN+2027-88175 |
@@ -119,6 +118,7 @@ Gerado em: 2026-12-15 05:00:11 (horário de São Paulo — UTC-3)
 | 2027/01/24 | CORRIDA SOLIDÁRIA DAS NAÇÕES PIRACICABA - 2026 | - | Piracicaba | ASSOCIACAO CULTURAL FESTA DAS NACOES DE PIRACICABA - FE | Aberto | https://www.ticketsports.com.br/e/CORRIDA+SOLID%C3%81RIA+DAS+NA%C3%87%C3%95ES+PIRACICABA+-+2026-86684 |
 | 2027/01/24 | CORRIDA DO CENTENÁRIO - ESPORTE CLUBE PRIMAVERA | - | Indaiatuba | ESPORTE CLUBE PRIMAVERA | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DO+CENTEN%C3%81RIO+-+ESPORTE+CLUBE+PRIMAVERA-89058 |
 | 2027/01/24 | CORRIDA ADC ZF CLUBE | - | Sorocaba | PROEESP | Aberto | https://www.ticketsports.com.br/e/CORRIDA+ADC+ZF+CLUBE-88536 |
+| 2027/01/24 | CORRIDA DO PADROEIRO SÃO SEBASTIÃO 2027 | - | São Sebastião | 2F CONSULTORIA E EVENTOS | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DO+PADROEIRO+S%C3%83O+SEBASTI%C3%83O+2027-89277 |
 | 2027/01/24 | MARATONA OFICIAL DE RIBEIRÃO PRETO PIRACANJUBA PROFORCE 2027 | - | Ribeirão Preto | EQUILIBRIO SPORTS | Aberto | https://www.ticketsports.com.br/e/MARATONA+OFICIAL+DE+RIBEIR%C3%83O+PRETO+PIRACANJUBA+PROFORCE+2027-86058 |
 | 2027/01/31 | 19ª COPA INTERIOR DE TRIATHLON - SÃO PEDRO (1ª ETAPA) | - | São Pedro | Chelso Sports | Aberto | https://www.ticketsports.com.br/e/19%C2%AA+COPA+INTERIOR+DE+TRIATHLON+-+S%C3%83O+PEDRO+(1%C2%AA+ETAPA)-88671 |
 | 2027/01/31 | MEIA MARATONA SORVETES JUNDIÁ | - | Jundiaí | SBS SPORTS LTDA | Aberto | https://www.ticketsports.com.br/e/MEIA+MARATONA+SORVETES+JUNDI%C3%81-88777 |
@@ -142,8 +142,6 @@ Gerado em: 2026-12-15 05:00:11 (horário de São Paulo — UTC-3)
 | 2027/02/21 | 2° EDIÇÃO DA CORRIDA CRISTÃ | - | Ribeirão Preto | EQUILIBRIO SPORTS | Aberto | https://www.ticketsports.com.br/e/2%C2%B0+EDI%C3%87%C3%83O+DA+CORRIDA+CRIST%C3%83-88347 |
 | 2027/02/21 | ROTA DO PICO - ETAPA ROTA TRAIL - 4ª edição | - | Mairiporã | Rota do Pico | Aberto | https://www.ticketsports.com.br/e/ROTA+DO+PICO+-+ETAPA+ROTA+TRAIL+-+4%C2%AA+edi%C3%A7%C3%A3o-89244 |
 | 2027/02/28 | CIRCUITO OSCAR 2026-2027 - 3ª ETAPA - SÃO JOSÉ 2 | - | São José dos Campos | Avatar Sports | Aberto | https://www.ticketsports.com.br/e/CIRCUITO+OSCAR+2026-2027+-+3%C2%AA+ETAPA+-+S%C3%83O+JOS%C3%89+2-88708 |
-| 2027/02/28 | CORRENDO COM OS ODS 2027 | - | Santos | Nunes Projetos Incentivados | Aberto | https://www.ticketsports.com.br/e/CORRENDO+COM+OS+ODS+2027-88887 |
-| 2027/02/28 | 30K PRAIA GRANDE | - | Praia Grande | SBS SPORTS LTDA | Aberto | https://www.ticketsports.com.br/e/30K+PRAIA+GRANDE-89323 |
 | 2027/04/03 | 11ª Maratoninha de São Paulo | - | Campo de Marte | Yescom | aberto | https://www.yescom.com.br/maratoninha/2027/index.html |
 | 2027/04/03 | 31ª Maratona Int'l de São Paulo - 2ª Corrida das Nações | - | Campo de Marte | Yescom | aberto | https://www.yescom.com.br/maratonasp/2027/index.asp |
 | 2027/05/09 | Corrida 106 Anos da Folha de São Paulo | - | Vale do Anhangabaú | Yescom | breve | https://yescom.com.br/ |
@@ -159,7 +157,7 @@ Gerado em: 2026-12-15 05:00:11 (horário de São Paulo — UTC-3)
 | 2027/11/07 | 35ª Corrida Mulher-Maravilha São Paulo | - | Ponte Estaiada | Yescom | breve | https://yescom.com.br/ |
 | 2027/12/12 | Barbie Run São Paulo | - | Campo de Marte | Yescom | breve | https://yescom.com.br/ |
 
-## Corridas Internacionais (2026/Dec/15)
+## Corridas Internacionais (2026/Dec/16)
 
 Nenhuma corrida encontrada.
 
