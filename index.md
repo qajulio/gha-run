@@ -1,8 +1,8 @@
-# Corridas — SP Capital, Interior/Litoral & Internacional (2026/Dec/16)
+# Corridas — SP Capital, Interior/Litoral & Internacional (2026/Dec/18)
 
-Gerado em: 2026-12-16 17:03:48 (horário de São Paulo — UTC-3)
+Gerado em: 2026-12-18 13:30:20 (horário de São Paulo — UTC-3)
 
-## Corridas em São Paulo - Capital (SP) (2026/Dec/16)
+## Corridas em São Paulo - Capital (SP) (2026/Dec/18)
 
 | DATA | NOME | DISTANCIAS | LOCAL | ORGANIZACAO | OBSERVACAO | SITE |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10,7 +10,6 @@ Gerado em: 2026-12-16 17:03:48 (horário de São Paulo — UTC-3)
 | 2026/12/19 | NIGHT RUN TIETÊ | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/NIGHT+RUN+TIET%C3%8A+-88857 |
 | 2026/12/19 | Barbie Run São Paulo | - | São Paulo | Yescom | expo | https://yescom.com.br/barbierun/2026/sp/index.html |
 | 2026/12/20 | CORRIDA DO NARUTO - SÃO PAULO | - | São Paulo | ORG EVENTOS | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DO+NARUTO+-+S%C3%83O+PAULO-88258 |
-| 2026/12/20 | GOSPEL RUN | - | São Paulo | ATLETAS DO BEM | Aberto | https://www.ticketsports.com.br/e/GOSPEL+RUN-88030 |
 | 2026/12/24 | 1ª NATAL RUN | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/1%C2%AA+NATAL+RUN-89245 |
 | 2026/12/24 | CORRIDA DE NATAL 5KM | - | São Paulo | Prof° Neuri Dantas | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DE+NATAL+5KM-88827 |
 | 2026/12/26 | 30ª NIGHT RUN  PINHEIROS | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/30%C2%AA+NIGHT+RUN++PINHEIROS-86202 |
@@ -28,7 +27,10 @@ Gerado em: 2026-12-16 17:03:48 (horário de São Paulo — UTC-3)
 | 2027/01/10 | SUMMER RUN 2027 ETAPA IPIRANGA | - | São Paulo | TBF SPORTS BRASIL LTDA | Aberto | https://www.ticketsports.com.br/e/SUMMER+RUN+2027+ETAPA+IPIRANGA-89140 |
 | 2027/01/16 | 2ª NIGHT RUN TIETÊ | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/2%C2%AA+NIGHT+RUN+TIET%C3%8A+-89098 |
 | 2027/01/17 | STORM RUN SUMMER EDITION 2027 | - | São Paulo | Sagaz Esportes | Aberto | https://www.ticketsports.com.br/e/STORM+RUN+SUMMER+EDITION+2027-88713 |
+| 2027/01/17 | 3ª SUMMER INTERLAGOS RUN 2027 | - | São Paulo | TBF SPORTS BRASIL LTDA | Aberto | https://www.ticketsports.com.br/e/3%C2%AA+SUMMER+INTERLAGOS+RUN+2027-89316 |
+| 2027/01/17 | CIRCUITO VERÃO | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/CIRCUITO+VER%C3%83O+-89380 |
 | 2027/01/17 | 7ª ECOLÓGIC RUN 2027 | - | São Paulo | TBF SPORTS BRASIL LTDA | Aberto | https://www.ticketsports.com.br/e/7%C2%AA+ECOL%C3%93GIC+RUN+2027-89104 |
+| 2027/01/23 | 21ª NIGHT RUN NOVO RIO PINHEIROS | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/21%C2%AA+NIGHT+RUN+NOVO+RIO+PINHEIROS-89381 |
 | 2027/01/24 | BONEKAS RUN 2027 | - | São Paulo | TBF SPORTS BRASIL LTDA | Aberto | https://www.ticketsports.com.br/e/BONEKAS+RUN+2027-89133 |
 | 2027/01/24 | 20ª Meia Maratona Int'l de São Paulo | - | São Paulo | Yescom | aberto | https://www.yescom.com.br/meiasp/2027/index.asp |
 | 2027/01/25 | 1ª CORRIDA 473 DE SÃO PAULO | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+473+DE+S%C3%83O+PAULO+-89214 |
@@ -86,11 +88,11 @@ Gerado em: 2026-12-16 17:03:48 (horário de São Paulo — UTC-3)
 | 2027/10/17 | 2ª UOL Run | - | São Paulo | Yescom | breve | https://yescom.com.br/ |
 | 2027/10/24 | Athenas Run Longer 2027 | 14K, 21.1K, 28K, 7K | São Paulo | Iguana Sports | - | https://iguanasports.com.br/blogs/calendario-corridas-de-rua/athenas-run-longer-2027 |
 | 2027/11/07 | 35ª Corrida Mulher-Maravilha São Paulo | - | São Paulo | Yescom | breve | https://yescom.com.br/ |
-| 2027/11/28 | Venus Women's Half Marathon 2027 | 10K, 15K, 21.1K, 5K | São Paulo | Iguana Sports | - | https://iguanasports.com.br/blogs/calendario-corridas-de-rua/venus-womens-half-marathon |
+| 2027/11/28 | Venus Women's Half Marathon 2027 \| São Paulo | 10K, 15K, 21.1K, 5K | São Paulo | Iguana Sports | - | https://iguanasports.com.br/blogs/calendario-corridas-de-rua/venus-womens-half-marathon |
 | 2027/12/12 | Barbie Run São Paulo | - | São Paulo | Yescom | breve | https://yescom.com.br/ |
 | 2027/12/31 | CLUBE TRIATHLON SP 2027 | - | São Paulo | CBTRI | Aberto | https://www.ticketsports.com.br/e/CLUBE+TRIATHLON+SP+2027-89127 |
 
-## Corridas em São Paulo - Interior/Litoral (SP) (2026/Dec/16)
+## Corridas em São Paulo - Interior/Litoral (SP) (2026/Dec/18)
 
 | DATA | NOME | DISTANCIAS | LOCAL | ORGANIZACAO | OBSERVACAO | SITE |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -99,7 +101,6 @@ Gerado em: 2026-12-16 17:03:48 (horário de São Paulo — UTC-3)
 | 2026/12/20 | 18º CIRCUITO NETUNO DE TRAVESSIAS - 5ª ETAPA | - | São Vicente | YPS Eventos Esportivos | Aberto | https://www.ticketsports.com.br/e/18%C2%BA+CIRCUITO+NETUNO+DE+TRAVESSIAS+-+5%C2%AA+ETAPA-85416 |
 | 2026/12/20 | 3ª  CIRCUITO ALPHA BARUERI | - | Barueri | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/3%C2%AA++CIRCUITO+ALPHA+BARUERI-88253 |
 | 2026/12/20 | 3ª CIRCUITO ALPHA BARUERI  EDIÇÃO ESPECIAL | - | Barueri | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/3%C2%AA+CIRCUITO+ALPHA+BARUERI++EDI%C3%87%C3%83O+ESPECIAL-88069 |
-| 2026/12/20 | VAMO CORRER JUNTO - 2° EDIÇÃO | - | São Bernardo do Campo | Instituto da Mulher Brasileira | Aberto | https://www.ticketsports.com.br/e/VAMO+CORRER+JUNTO+-+2%C2%B0+EDI%C3%87%C3%83O-88461 |
 | 2026/12/20 | DESAFIO DE NATAL 2026 | - | São Vicente | ATP Marketing Esportivo | Aberto | https://www.ticketsports.com.br/e/DESAFIO+DE+NATAL+2026-88574 |
 | 2026/12/27 | CORRIDA DA VIRADA 2026 | - | Ribeirão Preto | RP SPORTS | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DA+VIRADA+2026-88715 |
 | 2026/12/27 | ALPHAVILLE RUN | - | Barueri | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/ALPHAVILLE+RUN+-88260 |
@@ -157,7 +158,7 @@ Gerado em: 2026-12-16 17:03:48 (horário de São Paulo — UTC-3)
 | 2027/11/07 | 35ª Corrida Mulher-Maravilha São Paulo | - | Ponte Estaiada | Yescom | breve | https://yescom.com.br/ |
 | 2027/12/12 | Barbie Run São Paulo | - | Campo de Marte | Yescom | breve | https://yescom.com.br/ |
 
-## Corridas Internacionais (2026/Dec/16)
+## Corridas Internacionais (2026/Dec/18)
 
 Nenhuma corrida encontrada.
 
