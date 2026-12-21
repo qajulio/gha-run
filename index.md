@@ -1,21 +1,16 @@
-# Corridas — SP Capital, Interior/Litoral & Internacional (2026/Dec/18)
+# Corridas — SP Capital, Interior/Litoral & Internacional (2026/Dec/21)
 
-Gerado em: 2026-12-18 13:30:20 (horário de São Paulo — UTC-3)
+Gerado em: 2026-12-21 16:58:03 (horário de São Paulo — UTC-3)
 
-## Corridas em São Paulo - Capital (SP) (2026/Dec/18)
+## Corridas em São Paulo - Capital (SP) (2026/Dec/21)
 
 | DATA | NOME | DISTANCIAS | LOCAL | ORGANIZACAO | OBSERVACAO | SITE |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026/12/19 | CORRIDA DO BOB ESPONJA \| ESPECIAL DE NATAL SP | - | São Paulo | ORG EVENTOS | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DO+BOB+ESPONJA+%7C+ESPECIAL+DE+NATAL+SP-88613 |
-| 2026/12/19 | NIGHT RUN TIETÊ | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/NIGHT+RUN+TIET%C3%8A+-88857 |
-| 2026/12/19 | Barbie Run São Paulo | - | São Paulo | Yescom | expo | https://yescom.com.br/barbierun/2026/sp/index.html |
-| 2026/12/20 | CORRIDA DO NARUTO - SÃO PAULO | - | São Paulo | ORG EVENTOS | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DO+NARUTO+-+S%C3%83O+PAULO-88258 |
 | 2026/12/24 | 1ª NATAL RUN | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/1%C2%AA+NATAL+RUN-89245 |
 | 2026/12/24 | CORRIDA DE NATAL 5KM | - | São Paulo | Prof° Neuri Dantas | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DE+NATAL+5KM-88827 |
 | 2026/12/26 | 30ª NIGHT RUN  PINHEIROS | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/30%C2%AA+NIGHT+RUN++PINHEIROS-86202 |
 | 2026/12/27 | 2ª CORRIDA RÉVEILLON RUN 2026 | - | São Paulo | Tonbonfa | Aberto | https://www.ticketsports.com.br/e/2%C2%AA+CORRIDA+R%C3%89VEILLON+RUN+2026-88096 |
 | 2026/12/27 | CORRIDA CELEBRA RÉVEILLON | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/CORRIDA+CELEBRA+R%C3%89VEILLON-88826 |
-| 2026/12/27 | 27 RUN 3KM- CORRIDA DE ANO NOVO | - | São Paulo | ATLETAS DO BEM | Aberto | https://www.ticketsports.com.br/e/27+RUN+3KM-+CORRIDA+DE+ANO+NOVO-89357 |
 | 2026/12/31 | 101ª CORRIDA INTERNACIONAL DE SÃO SILVESTRE | - | São Paulo | Fundação Cásper Líbero | Aberto | https://www.ticketsports.com.br/e/101%C2%AA+CORRIDA+INTERNACIONAL+DE+S%C3%83O+SILVESTRE+-87655 |
 | 2026/12/31 | CORRIDA DA VIRADA 2026 | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DA+VIRADA+2026-86184 |
 | 2027/01/02 | 20ª NIGHT RUN  NOVO RIO PINHEIROS | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/20%C2%AA+NIGHT+RUN++NOVO+RIO+PINHEIROS-88958 |
@@ -55,6 +50,7 @@ Gerado em: 2026-12-18 13:30:20 (horário de São Paulo — UTC-3)
 | 2027/03/14 | WOMEN'S DAY - 2027 | - | São Paulo | WOMENS DAY | Aberto | https://www.ticketsports.com.br/e/WOMEN%27S+DAY+-+2027-88532 |
 | 2027/03/14 | BORBOLETAS RUN 2027 | - | São Paulo | TBF SPORTS BRASIL LTDA | Aberto | https://www.ticketsports.com.br/e/BORBOLETAS+RUN+2027-89312 |
 | 2027/03/14 | Athenas Run Faster 2027 | 10K, 15K, 21.1K, 5K | São Paulo | Iguana Sports | - | https://iguanasports.com.br/blogs/calendario-corridas-de-rua/athenas-run-faster-2027 |
+| 2027/03/21 | ONDE ESTÁ WALLY WALK AND RUN \| SÃO PAULO 2027 | - | São Paulo | ORG EVENTOS | Aberto | https://www.ticketsports.com.br/e/ONDE+EST%C3%81+WALLY+WALK+AND+RUN+%7C+S%C3%83O+PAULO+2027-89271 |
 | 2027/03/21 | DESTINO RUN 5KM | - | São Paulo | ATLETAS DO BEM | Aberto | https://www.ticketsports.com.br/e/DESTINO+RUN+5KM-89213 |
 | 2027/03/28 | NEW BALANCE 15K SÃO PAULO - 2027 | - | São Paulo | Run Sports | Aberto | https://www.ticketsports.com.br/e/NEW+BALANCE+15K+S%C3%83O+PAULO+-+2027-88774 |
 | 2027/03/28 | CORRIDA E CAMINHADA PELA INCLUSÃO - SP 2027 | - | São Paulo | INSTITUTO OLGA KOS | Aberto | https://www.ticketsports.com.br/e/CORRIDA+E+CAMINHADA+PELA+INCLUS%C3%83O+-+SP+2027-89052 |
@@ -67,6 +63,7 @@ Gerado em: 2026-12-18 13:30:20 (horário de São Paulo — UTC-3)
 | 2027/04/18 | CORRIDA MIX PÁSCOA | - | São Paulo | posto06 eventos esportivos | Aberto | https://www.ticketsports.com.br/e/CORRIDA+MIX+P%C3%81SCOA-89354 |
 | 2027/04/18 | Seven Run 2027 | 14K, 21.1K, 28K, 7K | São Paulo | Iguana Sports | - | https://iguanasports.com.br/products/seven-run-2027 |
 | 2027/04/25 | URBAN TRAIL RUN - PEDRA GRANDE | - | São Paulo | Sagaz Esportes | Aberto | https://www.ticketsports.com.br/e/URBAN+TRAIL+RUN+-+PEDRA+GRANDE-88810 |
+| 2027/05/02 | STORM RUN WOMANS EDITION 2027 | - | São Paulo | Sagaz Esportes | Aberto | https://www.ticketsports.com.br/e/STORM+RUN+WOMANS+EDITION+2027-88882 |
 | 2027/05/09 | Corrida 106 Anos da Folha de São Paulo | - | São Paulo | Yescom | breve | https://yescom.com.br/ |
 | 2027/05/16 | ASICS GOLDEN RUN 2027 - ETAPA SP | - | São Paulo | ASICS BRASIL | Aberto | https://www.ticketsports.com.br/e/ASICS+GOLDEN+RUN+2027+-+ETAPA+SP-89064 |
 | 2027/05/16 | 9ª Corrida do Café | - | São Paulo | Yescom | breve | https://yescom.com.br/ |
@@ -88,20 +85,14 @@ Gerado em: 2026-12-18 13:30:20 (horário de São Paulo — UTC-3)
 | 2027/10/17 | 2ª UOL Run | - | São Paulo | Yescom | breve | https://yescom.com.br/ |
 | 2027/10/24 | Athenas Run Longer 2027 | 14K, 21.1K, 28K, 7K | São Paulo | Iguana Sports | - | https://iguanasports.com.br/blogs/calendario-corridas-de-rua/athenas-run-longer-2027 |
 | 2027/11/07 | 35ª Corrida Mulher-Maravilha São Paulo | - | São Paulo | Yescom | breve | https://yescom.com.br/ |
-| 2027/11/28 | Venus Women's Half Marathon 2027 \| São Paulo | 10K, 15K, 21.1K, 5K | São Paulo | Iguana Sports | - | https://iguanasports.com.br/blogs/calendario-corridas-de-rua/venus-womens-half-marathon |
+| 2027/11/28 | Venus Women's Half Marathon 2027 | 10K, 15K, 21.1K, 5K | São Paulo | Iguana Sports | - | https://iguanasports.com.br/blogs/calendario-corridas-de-rua/venus-womens-half-marathon |
 | 2027/12/12 | Barbie Run São Paulo | - | São Paulo | Yescom | breve | https://yescom.com.br/ |
 | 2027/12/31 | CLUBE TRIATHLON SP 2027 | - | São Paulo | CBTRI | Aberto | https://www.ticketsports.com.br/e/CLUBE+TRIATHLON+SP+2027-89127 |
 
-## Corridas em São Paulo - Interior/Litoral (SP) (2026/Dec/18)
+## Corridas em São Paulo - Interior/Litoral (SP) (2026/Dec/21)
 
 | DATA | NOME | DISTANCIAS | LOCAL | ORGANIZACAO | OBSERVACAO | SITE |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026/12/19 | CORRIDA DE ANIVERSÁRIO PONTE ESTAIADA | - | São Bernardo do Campo | TONI EVENTOS | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DE+ANIVERS%C3%81RIO+PONTE+ESTAIADA-88190 |
-| 2026/12/19 | Barbie Run São Paulo | - | Campo de Marte | Yescom | expo | https://yescom.com.br/barbierun/2026/sp/index.html |
-| 2026/12/20 | 18º CIRCUITO NETUNO DE TRAVESSIAS - 5ª ETAPA | - | São Vicente | YPS Eventos Esportivos | Aberto | https://www.ticketsports.com.br/e/18%C2%BA+CIRCUITO+NETUNO+DE+TRAVESSIAS+-+5%C2%AA+ETAPA-85416 |
-| 2026/12/20 | 3ª  CIRCUITO ALPHA BARUERI | - | Barueri | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/3%C2%AA++CIRCUITO+ALPHA+BARUERI-88253 |
-| 2026/12/20 | 3ª CIRCUITO ALPHA BARUERI  EDIÇÃO ESPECIAL | - | Barueri | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/3%C2%AA+CIRCUITO+ALPHA+BARUERI++EDI%C3%87%C3%83O+ESPECIAL-88069 |
-| 2026/12/20 | DESAFIO DE NATAL 2026 | - | São Vicente | ATP Marketing Esportivo | Aberto | https://www.ticketsports.com.br/e/DESAFIO+DE+NATAL+2026-88574 |
 | 2026/12/27 | CORRIDA DA VIRADA 2026 | - | Ribeirão Preto | RP SPORTS | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DA+VIRADA+2026-88715 |
 | 2026/12/27 | ALPHAVILLE RUN | - | Barueri | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/ALPHAVILLE+RUN+-88260 |
 | 2026/12/30 | 35ª CORRIDA DE SÃO MIGUEL - JUQUEHY 2026 | - | São Sebastião | YPS Eventos Esportivos | Aberto | https://www.ticketsports.com.br/e/35%C2%AA+CORRIDA+DE+S%C3%83O+MIGUEL+-+JUQUEHY+2026-88917 |
@@ -143,6 +134,11 @@ Gerado em: 2026-12-18 13:30:20 (horário de São Paulo — UTC-3)
 | 2027/02/21 | 2° EDIÇÃO DA CORRIDA CRISTÃ | - | Ribeirão Preto | EQUILIBRIO SPORTS | Aberto | https://www.ticketsports.com.br/e/2%C2%B0+EDI%C3%87%C3%83O+DA+CORRIDA+CRIST%C3%83-88347 |
 | 2027/02/21 | ROTA DO PICO - ETAPA ROTA TRAIL - 4ª edição | - | Mairiporã | Rota do Pico | Aberto | https://www.ticketsports.com.br/e/ROTA+DO+PICO+-+ETAPA+ROTA+TRAIL+-+4%C2%AA+edi%C3%A7%C3%A3o-89244 |
 | 2027/02/28 | CIRCUITO OSCAR 2026-2027 - 3ª ETAPA - SÃO JOSÉ 2 | - | São José dos Campos | Avatar Sports | Aberto | https://www.ticketsports.com.br/e/CIRCUITO+OSCAR+2026-2027+-+3%C2%AA+ETAPA+-+S%C3%83O+JOS%C3%89+2-88708 |
+| 2027/02/28 | CORRENDO COM OS ODS 2027 | - | Santos | Nunes Projetos Incentivados | Aberto | https://www.ticketsports.com.br/e/CORRENDO+COM+OS+ODS+2027-88887 |
+| 2027/02/28 | 30K PRAIA GRANDE | - | Praia Grande | SBS SPORTS LTDA | Aberto | https://www.ticketsports.com.br/e/30K+PRAIA+GRANDE-89323 |
+| 2027/02/28 | 6 CORRIDA ALPHA RUNNING | - | Sumaré | ALPHA RUNNING | Aberto | https://www.ticketsports.com.br/e/6+CORRIDA+ALPHA+RUNNING++++++++++-89224 |
+| 2027/02/28 | 1ª CORRIDA CATÓLICA DE RIO PRETO 2027 | - | São José do Rio Preto | SBRSPORTS - Eventos Esportivos | Aberto | https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+CAT%C3%93LICA+DE+RIO+PRETO+2027+-88788 |
+| 2027/02/28 | 3ª CORRIDA DE RUA EM ALTAIR SP | - | Altair | DEPARTAMENTO DE ESPORTE DE ALTAIR SP | Aberto | https://www.ticketsports.com.br/e/3%C2%AA+CORRIDA+DE+RUA+EM+ALTAIR+SP-88725 |
 | 2027/04/03 | 11ª Maratoninha de São Paulo | - | Campo de Marte | Yescom | aberto | https://www.yescom.com.br/maratoninha/2027/index.html |
 | 2027/04/03 | 31ª Maratona Int'l de São Paulo - 2ª Corrida das Nações | - | Campo de Marte | Yescom | aberto | https://www.yescom.com.br/maratonasp/2027/index.asp |
 | 2027/05/09 | Corrida 106 Anos da Folha de São Paulo | - | Vale do Anhangabaú | Yescom | breve | https://yescom.com.br/ |
@@ -158,7 +154,7 @@ Gerado em: 2026-12-18 13:30:20 (horário de São Paulo — UTC-3)
 | 2027/11/07 | 35ª Corrida Mulher-Maravilha São Paulo | - | Ponte Estaiada | Yescom | breve | https://yescom.com.br/ |
 | 2027/12/12 | Barbie Run São Paulo | - | Campo de Marte | Yescom | breve | https://yescom.com.br/ |
 
-## Corridas Internacionais (2026/Dec/18)
+## Corridas Internacionais (2026/Dec/21)
 
 Nenhuma corrida encontrada.
 
