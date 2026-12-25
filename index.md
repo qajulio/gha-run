@@ -1,16 +1,13 @@
-# Corridas — SP Capital, Interior/Litoral & Internacional (2026/Dec/23)
+# Corridas — SP Capital, Interior/Litoral & Internacional (2026/Dec/25)
 
-Gerado em: 2026-12-23 14:36:50 (horário de São Paulo — UTC-3)
+Gerado em: 2026-12-25 14:24:28 (horário de São Paulo — UTC-3)
 
-## Corridas em São Paulo - Capital (SP) (2026/Dec/23)
+## Corridas em São Paulo - Capital (SP) (2026/Dec/25)
 
 | DATA | NOME | DISTANCIAS | LOCAL | ORGANIZACAO | OBSERVACAO | SITE |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026/12/24 | 1ª NATAL RUN | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/1%C2%AA+NATAL+RUN-89245 |
-| 2026/12/24 | CORRIDA DE NATAL 5KM | - | São Paulo | Prof° Neuri Dantas | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DE+NATAL+5KM-88827 |
 | 2026/12/26 | 30ª NIGHT RUN  PINHEIROS | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/30%C2%AA+NIGHT+RUN++PINHEIROS-86202 |
 | 2026/12/27 | CORRIDA CELEBRA RÉVEILLON | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/CORRIDA+CELEBRA+R%C3%89VEILLON-88826 |
-| 2026/12/31 | 101ª CORRIDA INTERNACIONAL DE SÃO SILVESTRE | - | São Paulo | Fundação Cásper Líbero | Aberto | https://www.ticketsports.com.br/e/101%C2%AA+CORRIDA+INTERNACIONAL+DE+S%C3%83O+SILVESTRE+-87655 |
 | 2026/12/31 | CORRIDA DA VIRADA 2026 | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DA+VIRADA+2026-86184 |
 | 2027/01/02 | 20ª NIGHT RUN  NOVO RIO PINHEIROS | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/20%C2%AA+NIGHT+RUN++NOVO+RIO+PINHEIROS-88958 |
 | 2027/01/03 | 1ª CORRIDA DO VERDE | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+DO+VERDE+-88959 |
@@ -94,7 +91,7 @@ Gerado em: 2026-12-23 14:36:50 (horário de São Paulo — UTC-3)
 | 2027/12/12 | Barbie Run São Paulo | - | São Paulo | Yescom | breve | https://yescom.com.br/ |
 | 2027/12/31 | CLUBE TRIATHLON SP 2027 | - | São Paulo | CBTRI | Aberto | https://www.ticketsports.com.br/e/CLUBE+TRIATHLON+SP+2027-89127 |
 
-## Corridas em São Paulo - Interior/Litoral (SP) (2026/Dec/23)
+## Corridas em São Paulo - Interior/Litoral (SP) (2026/Dec/25)
 
 | DATA | NOME | DISTANCIAS | LOCAL | ORGANIZACAO | OBSERVACAO | SITE |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -123,6 +120,7 @@ Gerado em: 2026-12-23 14:36:50 (horário de São Paulo — UTC-3)
 | 2027/01/31 | SUPER ACTION INDAIATUBA 2027 | - | Indaiatuba | TUBIG SPORTS | Aberto | https://www.ticketsports.com.br/e/SUPER+ACTION+INDAIATUBA+2027-89226 |
 | 2027/01/31 | SUPER RUN INDAIATUBA 2027 - NOVA YORK | - | Indaiatuba | TUBIG SPORTS | Aberto | https://www.ticketsports.com.br/e/SUPER+RUN+INDAIATUBA+2027+-+NOVA+YORK-89230 |
 | 2027/01/31 | 3ª SUMMER RUN ALPHAVILE BARUERI 2027 | - | Barueri | TBF SPORTS BRASIL LTDA | Aberto | https://www.ticketsports.com.br/e/3%C2%AA+SUMMER+RUN+ALPHAVILE+BARUERI+2027-89013 |
+| 2027/01/31 | 1º CORRIDA DE STARTRUN | - | Carapicuíba | CORRER PARA VIVER | Aberto | https://www.ticketsports.com.br/e/1%C2%BA+CORRIDA+DE+STARTRUN-89430 |
 | 2027/02/06 | CORRIDA MIX FOLIA TABOÃO 2027 | - | Taboão da Serra | posto06 eventos esportivos | Aberto | https://www.ticketsports.com.br/e/CORRIDA+MIX+FOLIA+TABO%C3%83O+2027-89233 |
 | 2027/02/07 | CORRENDO PELO PROPÓSITO | - | Mogi das Cruzes | UHUW EVENTOS | Aberto | https://www.ticketsports.com.br/e/CORRENDO+PELO+PROP%C3%93SITO-88607 |
 | 2027/02/14 | CIRCUITO DE CORRIDAS PAGUE MENOS - 1ª ETAPA INDAIATUBA 2027 | - | Indaiatuba | Chelso Sports | Aberto | https://www.ticketsports.com.br/e/CIRCUITO+DE+CORRIDAS+PAGUE+MENOS+-+1%C2%AA+ETAPA+INDAIATUBA+2027-88889 |
@@ -143,6 +141,7 @@ Gerado em: 2026-12-23 14:36:50 (horário de São Paulo — UTC-3)
 | 2027/02/28 | 30K PRAIA GRANDE | - | Praia Grande | SBS SPORTS LTDA | Aberto | https://www.ticketsports.com.br/e/30K+PRAIA+GRANDE-89323 |
 | 2027/02/28 | 6 CORRIDA ALPHA RUNNING | - | Sumaré | ALPHA RUNNING | Aberto | https://www.ticketsports.com.br/e/6+CORRIDA+ALPHA+RUNNING++++++++++-89224 |
 | 2027/02/28 | 1ª CORRIDA CATÓLICA DE RIO PRETO 2027 | - | São José do Rio Preto | SBRSPORTS - Eventos Esportivos | Aberto | https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+CAT%C3%93LICA+DE+RIO+PRETO+2027+-88788 |
+| 2027/02/28 | 3ª CORRIDA DE RUA EM ALTAIR SP | - | Altair | DEPARTAMENTO DE ESPORTE DE ALTAIR SP | Aberto | https://www.ticketsports.com.br/e/3%C2%AA+CORRIDA+DE+RUA+EM+ALTAIR+SP-88725 |
 | 2027/04/03 | 11ª Maratoninha de São Paulo | - | Campo de Marte | Yescom | aberto | https://www.yescom.com.br/maratoninha/2027/index.html |
 | 2027/04/03 | 31ª Maratona Int'l de São Paulo - 2ª Corrida das Nações | - | Campo de Marte | Yescom | aberto | https://www.yescom.com.br/maratonasp/2027/index.asp |
 | 2027/05/09 | Corrida 106 Anos da Folha de São Paulo | - | Vale do Anhangabaú | Yescom | breve | https://yescom.com.br/ |
@@ -158,7 +157,7 @@ Gerado em: 2026-12-23 14:36:50 (horário de São Paulo — UTC-3)
 | 2027/11/07 | 35ª Corrida Mulher-Maravilha São Paulo | - | Ponte Estaiada | Yescom | breve | https://yescom.com.br/ |
 | 2027/12/12 | Barbie Run São Paulo | - | Campo de Marte | Yescom | breve | https://yescom.com.br/ |
 
-## Corridas Internacionais (2026/Dec/23)
+## Corridas Internacionais (2026/Dec/25)
 
 Nenhuma corrida encontrada.
 
