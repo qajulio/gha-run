@@ -1,13 +1,11 @@
-# Corridas — SP Capital, Interior/Litoral & Internacional (2026/Dec/25)
+# Corridas — SP Capital, Interior/Litoral & Internacional (2026/Dec/28)
 
-Gerado em: 2026-12-25 14:24:28 (horário de São Paulo — UTC-3)
+Gerado em: 2026-12-28 18:11:13 (horário de São Paulo — UTC-3)
 
-## Corridas em São Paulo - Capital (SP) (2026/Dec/25)
+## Corridas em São Paulo - Capital (SP) (2026/Dec/28)
 
 | DATA | NOME | DISTANCIAS | LOCAL | ORGANIZACAO | OBSERVACAO | SITE |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026/12/26 | 30ª NIGHT RUN  PINHEIROS | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/30%C2%AA+NIGHT+RUN++PINHEIROS-86202 |
-| 2026/12/27 | CORRIDA CELEBRA RÉVEILLON | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/CORRIDA+CELEBRA+R%C3%89VEILLON-88826 |
 | 2026/12/31 | CORRIDA DA VIRADA 2026 | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DA+VIRADA+2026-86184 |
 | 2027/01/02 | 20ª NIGHT RUN  NOVO RIO PINHEIROS | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/20%C2%AA+NIGHT+RUN++NOVO+RIO+PINHEIROS-88958 |
 | 2027/01/03 | 1ª CORRIDA DO VERDE | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+DO+VERDE+-88959 |
@@ -39,6 +37,7 @@ Gerado em: 2026-12-25 14:24:28 (horário de São Paulo — UTC-3)
 | 2027/02/07 | CORRIDA MIX FOLIA 2027 | - | São Paulo | posto06 eventos esportivos | Aberto | https://www.ticketsports.com.br/e/CORRIDA+MIX+FOLIA+2027-89228 |
 | 2027/02/14 | 2ª ANGELS RUN 2027 | - | São Paulo | TBF SPORTS BRASIL LTDA | Aberto | https://www.ticketsports.com.br/e/2%C2%AA+ANGELS+RUN+2027-89008 |
 | 2027/02/14 | GLITTER RUN - pq villa lobos 5KM | - | São Paulo | ASSOCIAÇÃO ATLETAS DO BEM | Aberto | https://www.ticketsports.com.br/e/GLITTER+RUN+-+pq+villa+lobos+5KM-89082 |
+| 2027/02/21 | 5K LACTE 2027 | - | São Paulo | CORRER COM PROPÓSITOS | Aberto | https://www.ticketsports.com.br/e/5K+LACTE+2027-89436 |
 | 2027/02/21 | A CORRIDA DOS MUTANTES - META REAL EVOLUTION | - | São Paulo | META REAL SPORTS | Aberto | https://www.ticketsports.com.br/e/A+CORRIDA+DOS+MUTANTES+-+META+REAL+EVOLUTION-87981 |
 | 2027/02/27 | SPINNATION 3ª EDIÇÃO | - | São Paulo | SpinNation | Aberto | https://www.ticketsports.com.br/e/SPINNATION+3%C2%AA+EDI%C3%87%C3%83O-88615 |
 | 2027/02/28 | 8º AGITA ZONA SUL -  CORRIDA DE RUA E CAMINHADA | - | São Paulo | LIGA DE INCENTIVO AO ESPORTE | Aberto | https://www.ticketsports.com.br/e/8%C2%BA+AGITA+ZONA+SUL+-++CORRIDA+DE+RUA+E+CAMINHADA-89219 |
@@ -77,6 +76,7 @@ Gerado em: 2026-12-25 14:24:28 (horário de São Paulo — UTC-3)
 | 2027/06/20 | Athenas Run Stronger 2027 | 12K, 18K, 25K, 6K | São Paulo | Iguana Sports | - | https://iguanasports.com.br/products/athenas-run-stronger-2027 |
 | 2027/07/25 | Nike SP City Marathon 2027 | 21.1K, 42.2K | São Paulo | Iguana Sports | - | https://iguanasports.com.br/blogs/calendario-corridas-de-rua/nike-sp-city-marathon-2027 |
 | 2027/08/01 | 4ª Hello Kitty Fun Run São Paulo | - | São Paulo | Yescom | breve | https://yescom.com.br/ |
+| 2027/08/22 | MARATONA FILA 2027 | - | São Paulo | Beta Sports | Aberto | https://www.ticketsports.com.br/e/MARATONA+FILA+2027-89260 |
 | 2027/08/29 | Run The Bridge 2027 | 10K, 15K, 30K, 5K | São Paulo | Iguana Sports | - | https://iguanasports.com.br/blogs/calendario-corridas-de-rua/run-the-bridge |
 | 2027/09/18 | 8ª Batman Run Series | - | São Paulo | Yescom | breve | https://yescom.com.br/ |
 | 2027/09/19 | 2027 Nubank Ultravioleta IRONMAN 70.3 São Paulo | - | São Paulo | UNLIMITED SPORTS | Aberto | https://www.ticketsports.com.br/e/2027+Nubank+Ultravioleta+IRONMAN+70.3+S%C3%A3o+Paulo-88393 |
@@ -91,12 +91,10 @@ Gerado em: 2026-12-25 14:24:28 (horário de São Paulo — UTC-3)
 | 2027/12/12 | Barbie Run São Paulo | - | São Paulo | Yescom | breve | https://yescom.com.br/ |
 | 2027/12/31 | CLUBE TRIATHLON SP 2027 | - | São Paulo | CBTRI | Aberto | https://www.ticketsports.com.br/e/CLUBE+TRIATHLON+SP+2027-89127 |
 
-## Corridas em São Paulo - Interior/Litoral (SP) (2026/Dec/25)
+## Corridas em São Paulo - Interior/Litoral (SP) (2026/Dec/28)
 
 | DATA | NOME | DISTANCIAS | LOCAL | ORGANIZACAO | OBSERVACAO | SITE |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026/12/27 | CORRIDA DA VIRADA 2026 | - | Ribeirão Preto | RP SPORTS | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DA+VIRADA+2026-88715 |
-| 2026/12/27 | ALPHAVILLE RUN | - | Barueri | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/ALPHAVILLE+RUN+-88260 |
 | 2026/12/30 | 35ª CORRIDA DE SÃO MIGUEL - JUQUEHY 2026 | - | São Sebastião | YPS Eventos Esportivos | Aberto | https://www.ticketsports.com.br/e/35%C2%AA+CORRIDA+DE+S%C3%83O+MIGUEL+-+JUQUEHY+2026-88917 |
 | 2027/01/16 | SAMBAXÉ RUN | - | São José do Rio Preto | CH RUNNERS | Aberto | https://www.ticketsports.com.br/e/SAMBAX%C3%89+RUN-88778 |
 | 2027/01/17 | 3ª MEIA MARATONA DE AMERICANA | - | Americana | Chelso Sports | Aberto | https://www.ticketsports.com.br/e/3%C2%AA+MEIA+MARATONA+DE+AMERICANA-88399 |
@@ -106,7 +104,6 @@ Gerado em: 2026-12-25 14:24:28 (horário de São Paulo — UTC-3)
 | 2027/01/23 | VIKINGS RUN 2027 | - | Piracicaba | Chelso Sports | Aberto | https://www.ticketsports.com.br/e/VIKINGS+RUN+2027-88175 |
 | 2027/01/23 | NIGHT MUSIC RUN - ETAPA SBC | - | São Bernardo do Campo | JF SPORTS | Aberto | https://www.ticketsports.com.br/e/NIGHT+MUSIC+RUN+-+ETAPA+SBC-88013 |
 | 2027/01/23 | CIRCUITO DE CORRIDAS DOS DISTRITOS DE CAMPINAS 2027 - etapa noturna centro | - | Campinas | Secretaria Municipal de Esportes e Lazer de Campinas | Aberto | https://www.ticketsports.com.br/e/CIRCUITO+DE+CORRIDAS+DOS+DISTRITOS+DE+CAMPINAS+2027+-+etapa+noturna+centro-88975 |
-| 2027/01/24 | GARDEN RUN - CORRIDA CAMPOS DE FLORES | - | Holambra | Arena Holambra | Aberto | https://www.ticketsports.com.br/e/GARDEN+RUN+-+CORRIDA+CAMPOS+DE+FLORES-88377 |
 | 2027/01/24 | 18º CIRCUITO NETUNO DE TRAVESSIAS - ETAPA FINAL | - | São Vicente | YPS Eventos Esportivos | Aberto | https://www.ticketsports.com.br/e/18%C2%BA+CIRCUITO+NETUNO+DE+TRAVESSIAS+-+ETAPA+FINAL-85417 |
 | 2027/01/24 | CORRIDA SOLIDÁRIA DAS NAÇÕES PIRACICABA - 2026 | - | Piracicaba | ASSOCIACAO CULTURAL FESTA DAS NACOES DE PIRACICABA - FE | Aberto | https://www.ticketsports.com.br/e/CORRIDA+SOLID%C3%81RIA+DAS+NA%C3%87%C3%95ES+PIRACICABA+-+2026-86684 |
 | 2027/01/24 | CORRIDA DO CENTENÁRIO - ESPORTE CLUBE PRIMAVERA | - | Indaiatuba | ESPORTE CLUBE PRIMAVERA | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DO+CENTEN%C3%81RIO+-+ESPORTE+CLUBE+PRIMAVERA-89058 |
@@ -142,6 +139,8 @@ Gerado em: 2026-12-25 14:24:28 (horário de São Paulo — UTC-3)
 | 2027/02/28 | 6 CORRIDA ALPHA RUNNING | - | Sumaré | ALPHA RUNNING | Aberto | https://www.ticketsports.com.br/e/6+CORRIDA+ALPHA+RUNNING++++++++++-89224 |
 | 2027/02/28 | 1ª CORRIDA CATÓLICA DE RIO PRETO 2027 | - | São José do Rio Preto | SBRSPORTS - Eventos Esportivos | Aberto | https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+CAT%C3%93LICA+DE+RIO+PRETO+2027+-88788 |
 | 2027/02/28 | 3ª CORRIDA DE RUA EM ALTAIR SP | - | Altair | DEPARTAMENTO DE ESPORTE DE ALTAIR SP | Aberto | https://www.ticketsports.com.br/e/3%C2%AA+CORRIDA+DE+RUA+EM+ALTAIR+SP-88725 |
+| 2027/03/06 | PARQUE NIGHT RUN - Xi EDICAO | - | Barretos | PARQUE NIGHT RUN | Aberto | https://www.ticketsports.com.br/e/PARQUE+NIGHT+RUN+-+Xi+EDICAO-89459 |
+| 2027/03/07 | RUN FOR GIRLS 2027 | - | Piracicaba | Chelso Sports | Aberto | https://www.ticketsports.com.br/e/RUN+FOR+GIRLS+2027-88578 |
 | 2027/04/03 | 11ª Maratoninha de São Paulo | - | Campo de Marte | Yescom | aberto | https://www.yescom.com.br/maratoninha/2027/index.html |
 | 2027/04/03 | 31ª Maratona Int'l de São Paulo - 2ª Corrida das Nações | - | Campo de Marte | Yescom | aberto | https://www.yescom.com.br/maratonasp/2027/index.asp |
 | 2027/05/09 | Corrida 106 Anos da Folha de São Paulo | - | Vale do Anhangabaú | Yescom | breve | https://yescom.com.br/ |
@@ -157,7 +156,7 @@ Gerado em: 2026-12-25 14:24:28 (horário de São Paulo — UTC-3)
 | 2027/11/07 | 35ª Corrida Mulher-Maravilha São Paulo | - | Ponte Estaiada | Yescom | breve | https://yescom.com.br/ |
 | 2027/12/12 | Barbie Run São Paulo | - | Campo de Marte | Yescom | breve | https://yescom.com.br/ |
 
-## Corridas Internacionais (2026/Dec/25)
+## Corridas Internacionais (2026/Dec/28)
 
 Nenhuma corrida encontrada.
 
