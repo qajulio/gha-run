@@ -1,8 +1,8 @@
-# Corridas — SP Capital, Interior/Litoral & Internacional (2026/Dec/28)
+# Corridas — SP Capital, Interior/Litoral & Internacional (2026/Dec/30)
 
-Gerado em: 2026-12-28 18:11:13 (horário de São Paulo — UTC-3)
+Gerado em: 2026-12-30 19:44:23 (horário de São Paulo — UTC-3)
 
-## Corridas em São Paulo - Capital (SP) (2026/Dec/28)
+## Corridas em São Paulo - Capital (SP) (2026/Dec/30)
 
 | DATA | NOME | DISTANCIAS | LOCAL | ORGANIZACAO | OBSERVACAO | SITE |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11,7 +11,6 @@ Gerado em: 2026-12-28 18:11:13 (horário de São Paulo — UTC-3)
 | 2027/01/03 | 1ª CORRIDA DO VERDE | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+DO+VERDE+-88959 |
 | 2027/01/09 | 1ª CORRIDA CELEBRA 2027 | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+CELEBRA+2027-89096 |
 | 2027/01/09 | 2ª NIGHT RUN ROTA NOTURNA | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/2%C2%AA+NIGHT+RUN+ROTA+NOTURNA-88962 |
-| 2027/01/10 | SAMPA RUN 5KM | - | São Paulo | ASSOCIAÇÃO ATLETAS DO BEM | Aberto | https://www.ticketsports.com.br/e/SAMPA+RUN+5KM-88815 |
 | 2027/01/10 | CORRIDA NOVO RIO PINHEIROS | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/CORRIDA+NOVO+RIO+PINHEIROS-88965 |
 | 2027/01/10 | SUMMER RUN 2027 ETAPA IPIRANGA | - | São Paulo | TBF SPORTS BRASIL LTDA | Aberto | https://www.ticketsports.com.br/e/SUMMER+RUN+2027+ETAPA+IPIRANGA-89140 |
 | 2027/01/16 | 2ª NIGHT RUN TIETÊ | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/2%C2%AA+NIGHT+RUN+TIET%C3%8A+-89098 |
@@ -27,6 +26,7 @@ Gerado em: 2026-12-28 18:11:13 (horário de São Paulo — UTC-3)
 | 2027/01/25 | TROFÉU CIDADE DE SÃO PAULO DROGASIL | - | São Paulo | JJS Eventos | Aberto | https://www.ticketsports.com.br/e/TROF%C3%89U+CIDADE+DE+S%C3%83O+PAULO+DROGASIL-87541 |
 | 2027/01/25 | 4ª PRINCESAS RUN 2027 | - | São Paulo | TBF SPORTS BRASIL LTDA | Aberto | https://www.ticketsports.com.br/e/4%C2%AA+PRINCESAS+RUN+2027-89090 |
 | 2027/01/25 | PROJETO RECICLANDO ESPERANÇA | - | São Paulo | PROJETO RECICLANDO ESPERANCA | Aberto | https://www.ticketsports.com.br/e/PROJETO+RECICLANDO+ESPERAN%C3%87A-89208 |
+| 2027/01/25 | CORRIDA DE TODOS 5KM | - | São Paulo | Prof° Neuri Dantas | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DE+TODOS+5KM-89473 |
 | 2027/01/30 | 2ª CORRIDA ECO RUN DO VERDE | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/2%C2%AA+CORRIDA+ECO+RUN+DO+VERDE-89424 |
 | 2027/01/30 | CORRIDA E CAMINHADA PARKINSON EM MOVIMENTO | - | São Paulo | CORRER COM PROPÓSITOS | Aberto | https://www.ticketsports.com.br/e/CORRIDA+E+CAMINHADA+PARKINSON+EM+MOVIMENTO-88974 |
 | 2027/01/30 | 3ª NIGHT RUN ROTA NOTURNA | - | São Paulo | Saúde Sports Org | Aberto | https://www.ticketsports.com.br/e/3%C2%AA+NIGHT+RUN+ROTA+NOTURNA-89426 |
@@ -37,11 +37,12 @@ Gerado em: 2026-12-28 18:11:13 (horário de São Paulo — UTC-3)
 | 2027/02/07 | CORRIDA MIX FOLIA 2027 | - | São Paulo | posto06 eventos esportivos | Aberto | https://www.ticketsports.com.br/e/CORRIDA+MIX+FOLIA+2027-89228 |
 | 2027/02/14 | 2ª ANGELS RUN 2027 | - | São Paulo | TBF SPORTS BRASIL LTDA | Aberto | https://www.ticketsports.com.br/e/2%C2%AA+ANGELS+RUN+2027-89008 |
 | 2027/02/14 | GLITTER RUN - pq villa lobos 5KM | - | São Paulo | ASSOCIAÇÃO ATLETAS DO BEM | Aberto | https://www.ticketsports.com.br/e/GLITTER+RUN+-+pq+villa+lobos+5KM-89082 |
-| 2027/02/21 | 5K LACTE 2027 | - | São Paulo | CORRER COM PROPÓSITOS | Aberto | https://www.ticketsports.com.br/e/5K+LACTE+2027-89436 |
 | 2027/02/21 | A CORRIDA DOS MUTANTES - META REAL EVOLUTION | - | São Paulo | META REAL SPORTS | Aberto | https://www.ticketsports.com.br/e/A+CORRIDA+DOS+MUTANTES+-+META+REAL+EVOLUTION-87981 |
 | 2027/02/27 | SPINNATION 3ª EDIÇÃO | - | São Paulo | SpinNation | Aberto | https://www.ticketsports.com.br/e/SPINNATION+3%C2%AA+EDI%C3%87%C3%83O-88615 |
+| 2027/02/28 | SAMPA RUN 5KM | - | São Paulo | ASSOCIAÇÃO ATLETAS DO BEM | Aberto | https://www.ticketsports.com.br/e/SAMPA+RUN+5KM-88815 |
 | 2027/02/28 | 8º AGITA ZONA SUL -  CORRIDA DE RUA E CAMINHADA | - | São Paulo | LIGA DE INCENTIVO AO ESPORTE | Aberto | https://www.ticketsports.com.br/e/8%C2%BA+AGITA+ZONA+SUL+-++CORRIDA+DE+RUA+E+CAMINHADA-89219 |
 | 2027/02/28 | TREINÃO CORAÇÃO EM MOVIMENTO | - | São Paulo | CORRENDO COM CORACAO | Aberto | https://www.ticketsports.com.br/e/TREIN%C3%83O+CORA%C3%87%C3%83O+EM+MOVIMENTO+-88891 |
+| 2027/03/06 | HOKA SUNSET RUN 2027 - SÃO PAULO | - | São Paulo | Beta Sports | Aberto | https://www.ticketsports.com.br/e/HOKA+SUNSET+RUN+2027+-+S%C3%83O+PAULO-89076 |
 | 2027/03/07 | CIRCUITO MORNING RUN 2027 | - | São Paulo | TBF SPORTS BRASIL LTDA | Aberto | https://www.ticketsports.com.br/e/CIRCUITO+MORNING+RUN+2027-89138 |
 | 2027/03/07 | CORRIDA TOP RUN | - | São Paulo | FPB ESPORTES | Aberto | https://www.ticketsports.com.br/e/CORRIDA+TOP+RUN-89289 |
 | 2027/03/07 | 33ª Corrida Mulher-Maravilha São Paulo | - | São Paulo | Yescom | aberto | https://yescom.com.br/corridamulhermaravilha/2027/sp/index.html |
@@ -91,17 +92,17 @@ Gerado em: 2026-12-28 18:11:13 (horário de São Paulo — UTC-3)
 | 2027/12/12 | Barbie Run São Paulo | - | São Paulo | Yescom | breve | https://yescom.com.br/ |
 | 2027/12/31 | CLUBE TRIATHLON SP 2027 | - | São Paulo | CBTRI | Aberto | https://www.ticketsports.com.br/e/CLUBE+TRIATHLON+SP+2027-89127 |
 
-## Corridas em São Paulo - Interior/Litoral (SP) (2026/Dec/28)
+## Corridas em São Paulo - Interior/Litoral (SP) (2026/Dec/30)
 
 | DATA | NOME | DISTANCIAS | LOCAL | ORGANIZACAO | OBSERVACAO | SITE |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026/12/30 | 35ª CORRIDA DE SÃO MIGUEL - JUQUEHY 2026 | - | São Sebastião | YPS Eventos Esportivos | Aberto | https://www.ticketsports.com.br/e/35%C2%AA+CORRIDA+DE+S%C3%83O+MIGUEL+-+JUQUEHY+2026-88917 |
 | 2027/01/16 | SAMBAXÉ RUN | - | São José do Rio Preto | CH RUNNERS | Aberto | https://www.ticketsports.com.br/e/SAMBAX%C3%89+RUN-88778 |
 | 2027/01/17 | 3ª MEIA MARATONA DE AMERICANA | - | Americana | Chelso Sports | Aberto | https://www.ticketsports.com.br/e/3%C2%AA+MEIA+MARATONA+DE+AMERICANA-88399 |
 | 2027/01/17 | CIRCUITO CORRE SP 2027 | - | Piracicaba | Chelso Sports | Aberto | https://www.ticketsports.com.br/e/CIRCUITO+CORRE+SP+2027-88056 |
 | 2027/01/17 | eco Run Club | - | Itatiba | UHUW EVENTOS | Aberto | https://www.ticketsports.com.br/e/eco+Run+Club-89222 |
 | 2027/01/20 | ANDAR COM FÉ, EU VOU! | - | Ribeirão Preto | EQUILIBRIO SPORTS | Aberto | https://www.ticketsports.com.br/e/ANDAR+COM+F%C3%89%2C+EU+VOU!-89232 |
 | 2027/01/23 | VIKINGS RUN 2027 | - | Piracicaba | Chelso Sports | Aberto | https://www.ticketsports.com.br/e/VIKINGS+RUN+2027-88175 |
+| 2027/01/23 | CIRCUITO VAIÊ!! ETAPA TIVOLI SHOPPING | - | Santa Bárbara d'Oeste | Davelo | Aberto | https://www.ticketsports.com.br/e/CIRCUITO+VAI%C3%8A!!+ETAPA+TIVOLI+SHOPPING-89471 |
 | 2027/01/23 | NIGHT MUSIC RUN - ETAPA SBC | - | São Bernardo do Campo | JF SPORTS | Aberto | https://www.ticketsports.com.br/e/NIGHT+MUSIC+RUN+-+ETAPA+SBC-88013 |
 | 2027/01/23 | CIRCUITO DE CORRIDAS DOS DISTRITOS DE CAMPINAS 2027 - etapa noturna centro | - | Campinas | Secretaria Municipal de Esportes e Lazer de Campinas | Aberto | https://www.ticketsports.com.br/e/CIRCUITO+DE+CORRIDAS+DOS+DISTRITOS+DE+CAMPINAS+2027+-+etapa+noturna+centro-88975 |
 | 2027/01/24 | 18º CIRCUITO NETUNO DE TRAVESSIAS - ETAPA FINAL | - | São Vicente | YPS Eventos Esportivos | Aberto | https://www.ticketsports.com.br/e/18%C2%BA+CIRCUITO+NETUNO+DE+TRAVESSIAS+-+ETAPA+FINAL-85417 |
@@ -139,8 +140,8 @@ Gerado em: 2026-12-28 18:11:13 (horário de São Paulo — UTC-3)
 | 2027/02/28 | 6 CORRIDA ALPHA RUNNING | - | Sumaré | ALPHA RUNNING | Aberto | https://www.ticketsports.com.br/e/6+CORRIDA+ALPHA+RUNNING++++++++++-89224 |
 | 2027/02/28 | 1ª CORRIDA CATÓLICA DE RIO PRETO 2027 | - | São José do Rio Preto | SBRSPORTS - Eventos Esportivos | Aberto | https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+CAT%C3%93LICA+DE+RIO+PRETO+2027+-88788 |
 | 2027/02/28 | 3ª CORRIDA DE RUA EM ALTAIR SP | - | Altair | DEPARTAMENTO DE ESPORTE DE ALTAIR SP | Aberto | https://www.ticketsports.com.br/e/3%C2%AA+CORRIDA+DE+RUA+EM+ALTAIR+SP-88725 |
-| 2027/03/06 | PARQUE NIGHT RUN - Xi EDICAO | - | Barretos | PARQUE NIGHT RUN | Aberto | https://www.ticketsports.com.br/e/PARQUE+NIGHT+RUN+-+Xi+EDICAO-89459 |
-| 2027/03/07 | RUN FOR GIRLS 2027 | - | Piracicaba | Chelso Sports | Aberto | https://www.ticketsports.com.br/e/RUN+FOR+GIRLS+2027-88578 |
+| 2027/03/06 | PARQUE NIGHT RUN - XI EDICAO | - | Barretos | PARQUE NIGHT RUN | Aberto | https://www.ticketsports.com.br/e/PARQUE+NIGHT+RUN+-+XI+EDICAO-89459 |
+| 2027/03/07 | CORRIDA DO DIA INTERNACIONAL DA MULHER - ITATIBA 2027 | - | Itatiba | BR10 SPORTS | Aberto | https://www.ticketsports.com.br/e/CORRIDA+DO+DIA+INTERNACIONAL+DA+MULHER+-+ITATIBA+2027+-89480 |
 | 2027/04/03 | 11ª Maratoninha de São Paulo | - | Campo de Marte | Yescom | aberto | https://www.yescom.com.br/maratoninha/2027/index.html |
 | 2027/04/03 | 31ª Maratona Int'l de São Paulo - 2ª Corrida das Nações | - | Campo de Marte | Yescom | aberto | https://www.yescom.com.br/maratonasp/2027/index.asp |
 | 2027/05/09 | Corrida 106 Anos da Folha de São Paulo | - | Vale do Anhangabaú | Yescom | breve | https://yescom.com.br/ |
@@ -156,7 +157,7 @@ Gerado em: 2026-12-28 18:11:13 (horário de São Paulo — UTC-3)
 | 2027/11/07 | 35ª Corrida Mulher-Maravilha São Paulo | - | Ponte Estaiada | Yescom | breve | https://yescom.com.br/ |
 | 2027/12/12 | Barbie Run São Paulo | - | Campo de Marte | Yescom | breve | https://yescom.com.br/ |
 
-## Corridas Internacionais (2026/Dec/28)
+## Corridas Internacionais (2026/Dec/30)
 
 Nenhuma corrida encontrada.
 
